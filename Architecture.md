@@ -28,7 +28,7 @@ graph TD
 ```
 
 ## Technology Stack
-- **Frontend:** [Vue](https://vuejs.org/guide/introduction.html + [Reka](https://reka-ui.com/docs/overview/getting-started) + [tailwind](https://tailwindcss.com/) & css for more complex styles
+- **Frontend:** [Vue](https://vuejs.org/guide/introduction.html) + [Reka](https://reka-ui.com/docs/overview/getting-started) + [tailwind](https://tailwindcss.com/) & css for more complex styles
 - **Backend:** Python + [Django](https://docs.djangoproject.com/en/5.2/), RESTful API
 - **Database:** [PostgreSQL](https://www.postgresql.org/docs/)
 - **Authentication/Integration:** [django-allauth(?)](https://docs.allauth.org/en/latest/)
