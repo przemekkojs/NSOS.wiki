@@ -1,0 +1,42 @@
+### [Home](Home)
+
+---
+
+### Use Cases
+- [Overview](Use-Cases/Overview)
+- [UC-01: Create Teacher](Use-Cases/UC-01-Create-Teacher-Account)
+- [UC-02: Define Position](Use-Cases/UC-02-Define-Academic-Position)
+- [UC-03: Create Subject](Use-Cases/UC-03-Create-Subject-Assign-Groups)
+- [UC-04: Overtime Dashboard](Use-Cases/UC-04-View-Overtime-Dashboard)
+- [UC-05: Hour Register](Use-Cases/UC-05-View-Personal-Hour-Register)
+- [UC-06: Modify Assignment](Use-Cases/UC-06-Modify-Teacher-Assignment)
+- [UC-07: Generate Report](Use-Cases/UC-07-Generate-Overtime-Report)
+- [UC-08: Manage Semester](Use-Cases/UC-08-Manage-Academic-Semester)
+
+---
+
+### Architecture
+- [Overview](Architecture/Overview)
+- [Database Schema](Architecture/Database-Schema)
+- [System Design](Architecture/System-Design)
+
+---
+
+### API
+- [API Overview](API/Overview)
+- [Endpoints](API/Endpoints)
+- [Authentication](API/Authentication)
+
+---
+
+### Development
+- [Setup Guide](Development/Setup-Guide)
+- [Contributing](Development/Contributing)
+- [Code Standards](Development/Code-Standards)
+
+---
+
+### Links
+- [GitHub Repo](https://github.com/przemekkojs/NSOS)
+- [Project Board](https://github.com/users/przemekkojs/projects/2)
+- [Issues](https://github.com/przemekkojs/NSOS/issues)
