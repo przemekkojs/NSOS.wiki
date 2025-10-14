@@ -2,7 +2,7 @@
 
 ---
 
-### Use Cases
+### [Use Cases](Use-Cases)
 - [Overview](Use-Cases)
 - [UC-01: Create Teacher](Use-Cases/UC-01-Create-Teacher-Account)
 - [UC-02: Define Position](Use-Cases/UC-02-Define-Academic-Position)
@@ -15,7 +15,7 @@
 
 ---
 
-### Architecture
+### [Architecture](Architecture)
 - [Overview](Architecture)
 - [Database Schema](Architecture/Database-Schema)
 - [System Design](Architecture/System-Design)
