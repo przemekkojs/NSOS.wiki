@@ -44,7 +44,7 @@ Detailed use case documentation for MVP features:
 - [UC-08: Manage Academic Semester](Use-Cases/UC-08-Manage-Academic-Semester)
 
 ### Technical Documentation
-- [Architecture Overview](Architecture/Overview) _(coming soon)_
+- [Architecture Overview](https://github.com/przemekkojs/NSOS/wiki/Architecture)
 - [Database Schema](Architecture/Database-Schema) _(coming soon)_
 - [API Documentation](API/Overview) _(coming soon)_
 - [Setup Guide](Development/Setup-Guide) _(coming soon)_
@@ -80,8 +80,8 @@ Detailed use case documentation for MVP features:
 ## Quick Links
 
 ### For Developers
-- [GitHub Repository](https://github.com/przemekkojs/NSOS) _(update with actual link)_
-- [Project Board](https://github.com/users/przemekkojs/projects/2) _(update with actual link)_
+- [GitHub Repository](https://github.com/przemekkojs/NSOS)
+- [Project Board](https://github.com/users/przemekkojs/projects/2)
 - [Issues](https://github.com/przemekkojs/NSOS/issues)
 - [Contributing Guidelines](Development/Contributing) _(coming soon)_
 
