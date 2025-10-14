@@ -18,6 +18,15 @@
 
 - **Optional diagram:** High-Level Component Diagram — boxes for Frontend, Backend, Database, Integrations, arrows for communication.
 
+```mermaid
+graph TD
+    Frontend[Frontend Web UI] -->|API Calls| Backend[Backend API]
+    Backend --> Database[(Database)]
+    Backend --> Integrations[Integration Layer]
+    Integrations --> OAuth[OAuth Provider]
+    Integrations --> Calendar[Google Calendar]
+```
+
 ## Technology Stack
 - **Frontend:** [Vue](https://vuejs.org/guide/introduction.html + [Reka](https://reka-ui.com/docs/overview/getting-started) + [tailwind](https://tailwindcss.com/) & css for more complex styles
 - **Backend:** Python + [Django](https://docs.djangoproject.com/en/5.2/), RESTful API
@@ -26,13 +35,48 @@
 - **Deployment:** Dockerized, deployable on VPS or cloud
 
 ## Modules / Components
-TODO:
+```mermaid
+graph TD
+    UM[User Management] -->|auth requests| Backend
+    OM[Overtime Management] -->|CRUD requests| Backend
+    Backend --> Database
+    Backend --> Integrations
+    Backend --> Notifications
+```
 
 ## Data Flow / Interactions
-TODO:
+Example:
+
+```mermaid
+sequenceDiagram
+    participant Prof as Professor
+    participant Frontend as Web UI
+    participant Backend as Backend API
+    participant DB as Database
+    participant Cal as Google Calendar
+
+    Prof->>Frontend: Fill overtime form
+    Frontend->>Backend: Submit overtime entry
+    Backend->>DB: Store entry
+    Backend->>Cal: Sync event (optional)
+    Backend-->>Frontend: Confirmation
+    Frontend-->>Prof: Show success message
+```
 
 ## Deployment / Environment
-TODO: 
+```mermaid
+graph TD
+    subgraph VPS/Cloud
+        FE[Frontend Container]
+        BE[Backend Container]
+        DB[(Database Container)]
+    end
+
+    FE --> BE
+    BE --> DB
+    BE --> OAuth[OAuth Provider]
+    BE --> Calendar[Google Calendar]
+```
 
 ## References & Links
 TODO: link to API documentation
