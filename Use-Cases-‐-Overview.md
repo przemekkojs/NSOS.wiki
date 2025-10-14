@@ -1,5 +1,3 @@
-# Use Cases Overview
-
 ## Introduction
 
 This section contains detailed use case documentation for the **Nasz System Obsługi Studiów (NSOS) MVP**. Each use case describes a specific interaction between a user (actor) and the system to accomplish a particular goal.
