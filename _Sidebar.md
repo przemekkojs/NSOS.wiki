@@ -15,7 +15,7 @@
 ### Architecture
 - [Overview](Architecture)
 - [Database Schema](Database-Schema)
-- [System Design](Architecture/System-Design)
+- [System Design](System-Design)
 
 ---
 
