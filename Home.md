@@ -1,6 +1,6 @@
 ## Project Overview
 
-**NSOS** is an academic management system designed to help educational institutions monitor and minimize teacher overtime by providing visibility into workload distribution against contracted hours (pensum).
+**NSOS** ‐ Nasz System Obsługi Studiów is an academic management system designed to help educational institutions monitor and minimize teacher overtime by providing visibility into workload distribution against contracted hours (pensum).
 
 ### Core Value
 - **Track** teacher working hours vs. contracted pensum in real-time
