@@ -1,5 +1,3 @@
-# Nasz System Obsługi Studiów NSOS
-
 ## Project Overview
 
 **NSOS** is an academic management system designed to help educational institutions monitor and minimize teacher overtime by providing visibility into workload distribution against contracted hours (pensum).
