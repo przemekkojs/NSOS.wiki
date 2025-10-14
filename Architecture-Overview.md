@@ -1,5 +1,3 @@
-# Architecture Overview 
-
 ## Introduction
 - **Purpose:** Provide a high-level overview of the system architecture.
 - **Scope:** Covers main modules, interactions, integrations, and deployment overview.
