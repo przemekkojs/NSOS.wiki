@@ -8,7 +8,7 @@
 - [UC-02: Create Institution](https://github.com/przemekkojs/NSOS/wiki/UC%E2%80%9002:-Create-Institution)
 - [UC-03: Add Staff Member To Institution](https://github.com/przemekkojs/NSOS/wiki/UC%E2%80%9003:-Add-Staff-Member-to-Institution)
 - [UC-04: Overtime Dashboard](Use-Cases/UC-04-View-Overtime-Dashboard)
-- [UC-05: Hour Register](Use-Cases/UC-05-View-Personal-Hour-Register)
+- [UC-05: Define Teacher Position & Pensum](https://github.com/przemekkojs/NSOS/wiki/UC%E2%80%9005:-Define-Teacher-Position-&-Pensum)
 - [UC-06: Modify Assignment](Use-Cases/UC-06-Modify-Teacher-Assignment)
 - [UC-07: Generate Report](Use-Cases/UC-07-Generate-Overtime-Report)
 - [UC-08: Manage Semester](Use-Cases/UC-08-Manage-Academic-Semester)
