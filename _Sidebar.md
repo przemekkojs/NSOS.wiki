@@ -4,7 +4,7 @@
 
 ### Use Cases
 - [Overview](Use-Cases)
-- [UC-01: Administrator Registration & Login](UC‐01:-Administrator-Registration-&-Login)
+- [UC-01: Administrator Registration & Login](https://github.com/przemekkojs/NSOS/wiki/UC%E2%80%9001:-Administrator-Registration-&-Login)
 - [UC-02: Define Position](Use-Cases/UC-02-Define-Academic-Position)
 - [UC-03: Create Subject](Use-Cases/UC-03-Create-Subject-Assign-Groups)
 - [UC-04: Overtime Dashboard](Use-Cases/UC-04-View-Overtime-Dashboard)
