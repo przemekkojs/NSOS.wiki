@@ -23,7 +23,8 @@ graph TD
     Backend --> Integrations[Integration Layer]
     Integrations --> OAuth[OAuth Provider]
     Integrations --> Calendar[Google Calendar]
-    Integrations --> AI Models
+    Integrations --> AI[AI Models]
+
 ```
 
 ## Technology Stack
