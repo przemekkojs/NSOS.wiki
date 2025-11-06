@@ -18,13 +18,17 @@
 
 ```mermaid
 graph TD
-    Frontend[Frontend Web UI] -->|API Calls| Backend[Backend API]
-    Backend --> Database[(Database)]
-    Backend --> Integrations[Integration Layer]
-    Integrations --> OAuth[OAuth Provider]
-    Integrations --> Calendar[Google Calendar]
-    Integrations --> AI[AI Models]
+    %% Nodes
+        Frontend[Frontend Web UI]
+        Backend[Backend API]
+        Database[(Database)]
+        Integrations[Integration Layer]
+        %% OAuth[OAuth Provider] - not in MVP
+        %% Calendar[Google Calendar] - not in MVP
 
+    %% Edge connections between nodes
+        Frontend --> |API Calls| Backend --> Database & Integrations
+        Integrations --> OAuth & Calendar
 ```
 
 ## Technology Stack
@@ -37,11 +41,16 @@ graph TD
 ## Modules / Components
 ```mermaid
 graph TD
-    UM[User Management] -->|auth requests| Backend
-    OM[Overtime Management] -->|CRUD requests| Backend
-    Backend --> Database
-    Backend --> Integrations
-    Backend --> Notifications
+    UM[User Management]
+    OM[Overtime Management]
+    Backend
+    Database
+    Integrations
+    Notifications
+
+    UM -->|auth requests| Backend
+    OM -->|CRUD requests| Backend
+    Backend --> Database & Integrations & Notifications
 ```
 
 ## Data Flow / Interactions

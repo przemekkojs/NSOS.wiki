@@ -18,6 +18,47 @@ The use cases are written following a standardized format to ensure consistency 
 | [UC-07](UC-07-Generate-Overtime-Report) | Generate Overtime Report | Administrator |
 | [UC-08](UC-08-Manage-Academic-Semester) | Manage Academic Semester | Administrator |
 
+## Use Case Index
+
+| ID | Name | Primary Actor |
+|---|---|---|
+| **Authentication & Institution Setup** |
+| [UC-01](UC-01-Register-And-Login-Admin) | Register and Login Administrator | Administrator |
+| [UC-02](UC-02-Create-Institution) | Create Institution | Administrator |
+| [UC-03](UC-03-Add-Employee-To-Institution) | Add Employee to Institution | Administrator |
+| **Semester & Academic Structure** |
+| [UC-04](UC-04-Create-Academic-Semester) | Create Academic Semester | Administrator |
+| [UC-05](UC-05-Define-Academic-Position) | Define Academic Position with Pensum | Administrator |
+| [UC-06](UC-06-Add-Custom-Holiday) | Add Custom Holiday to Semester | Administrator |
+| [UC-07](UC-07-Add-Study-Program) | Add Study Program to Semester | Administrator |
+| **Course & Group Management** |
+| [UC-08](UC-08-Create-Subject) | Create Subject (Course) | Administrator |
+| [UC-09](UC-09-Create-Group-Define-Schedule) | Create Group and Define Schedule | Administrator |
+| [UC-10](UC-10-Assign-Teachers-To-Group) | Assign Teachers to Group | Administrator |
+| **Workload Management** |
+| [UC-11](UC-11-View-Teacher-Workload-Dashboard) | View Teacher Workload Dashboard | Administrator |
+| [UC-12](UC-12-Optimize-Teacher-Assignments) | Optimize Teacher Assignments (Minimize Overtime) | Administrator |
+| [UC-13](UC-13-View-Personal-Schedule) | View Personal Schedule | Teacher |
+| [UC-14](UC-14-View-Personal-Hour-Register) | View Personal Hour Register | Teacher |
+| **Student Functions** |
+| [UC-15](UC-15-Browse-Available-Courses) | Browse and Filter Available Courses | Student |
+| [UC-16](UC-16-Enroll-In-Course) | Enroll in Course | Student |
+| [UC-17](UC-17-View-Course-Schedule) | View Course Schedule | Student |
+| [UC-18](UC-18-View-Grades) | View Grades | Student |
+| [UC-19](UC-19-Submit-Grade-Appeal) | Submit Grade Appeal | Student |
+| **Teacher Grading Functions** |
+| [UC-20](UC-20-View-Assigned-Groups) | View Assigned Teaching Groups | Teacher |
+| [UC-21](UC-21-Assign-Grades) | Assign Grades to Students | Teacher |
+| [UC-22](UC-22-Download-Student-List) | Download Student List | Teacher |
+| **Notifications & Reporting** |
+| [UC-23](UC-23-Send-Enrollment-Notification) | Send Enrollment Notification | System |
+| [UC-24](UC-24-Send-Class-Cancellation-Notice) | Send Class Cancellation Notice | System |
+| [UC-25](UC-25-Generate-Hours-Report) | Generate Hours Worked Report | Administrator |
+| **User Management** |
+| [UC-26](UC-26-Manage-User-Accounts) | Manage User Accounts (CRUD) | Administrator |
+| [UC-27](UC-27-Manage-Enrollment-Records) | Manage Enrollment Records | Administrator |
+| [UC-28](UC-28-Handle-Enrollment-Exceptions) | Handle Enrollment Exceptions | Administrator |
+
 ## Actor Descriptions
 
 ### Administrator
