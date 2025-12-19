@@ -10,3 +10,6 @@ All API endpoints are under `/api` route:
 **TODO**: Describe endpoints
 
 `/chat?question=` - our chatbot, returns answer to given question about the system.
+
+## Authentication
+**TODO**: (PK): T don't know anything about this topic... sry
